@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Syne:wght@400..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#474646", "on-tertiary-container": "#f0f0f0", "tertiary": "#535555", "on-error-container": "#93000a", "secondary-container": "#e5e2e1", "outline": "#737686", "on-tertiary-fixed-variant": "#454747", "on-secondary-container": "#656464", "tertiary-container": "#6c6d6d", "surface-container": "#eeeeec", "tertiary-fixed-dim": "#c6c6c6", "primary": "#004ac6", "surface-container-lowest": "#ffffff", "error": "#ba1a1a", "surface": "#f9f9f7", "surface-variant": "#e2e3e1", "surface-dim": "#dadad8", "tertiary-fixed": "#e2e2e2", "on-surface-variant": "#434655", "surface-container-high": "#e8e8e6", "on-primary-fixed-variant": "#003ea8", "error-container": "#ffdad6", "on-primary-container": "#eeefff", "inverse-primary": "#b4c5ff", "on-background": "#1a1c1b", "on-primary-fixed": "#00174b", "primary-container": "#2563eb", "outline-variant": "#c3c6d7", "background": "#f9f9f7", "on-tertiary-fixed": "#1a1c1c", "surface-tint": "#0053db", "on-error": "#ffffff", "primary-fixed": "#dbe1ff", "inverse-surface": "#2f3130", "surface-container-highest": "#e2e3e1", "on-tertiary": "#ffffff", "surface-container-low": "#f4f4f2", "secondary-fixed": "#e5e2e1", "on-secondary-fixed": "#1c1b1b", "on-secondary": "#ffffff", "secondary": "#5f5e5e", "surface-bright": "#f9f9f7", "secondary-fixed-dim": "#c8c6c5", "on-primary": "#ffffff", "on-surface": "#1a1c1b", "inverse-on-surface": "#f1f1ef", "primary-fixed-dim": "#b4c5ff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "space-md": "1rem", "margin": "1.25rem", "margin-desktop": "4rem", "gutter": "1.25rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "headline-lg": [ "Syne" ], "body-sm": [ "Hanken Grotesk" ], "label-caps": [ "JetBrains Mono" ], "headline-md": [ "Syne" ], "headline-sm": [ "Syne" ], "display-hero": [ "Syne" ], "label-code": [ "JetBrains Mono" ], "body-lg": [ "Hanken Grotesk" ], "body-md": [ "Hanken Grotesk" ], "display-hero-mobile": [ "Syne" ], "headline-lg-mobile": [ "Syne" ] }, "fontSize": { "headline-lg": [ "44px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "body-sm": [ "13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "headline-sm": [ "20px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "display-hero": [ "72px", { "lineHeight": "76px", "letterSpacing": "-0.03em", "fontWeight": "800" } ], "label-code": [ "12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "body-lg": [ "18px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-md": [ "15px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "display-hero-mobile": [ "40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "headline-lg-mobile": [ "30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><a class="sr-only focus:not-sr-only focus:fixed focus:top-space-sm focus:left-space-sm focus:z-[100] focus:px-space-md focus:py-space-sm focus:bg-primary focus:text-on-primary focus:font-label-caps focus:text-label-caps focus:rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface" href="#main-content">Skip to main content</a><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><a class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs px-space-xs" data-path="capabilities" href="#">KAI ANDERSON // SE</a><span class="hidden xl:inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-lg bg-surface-container text-tertiary font-label-code text-label-code"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>AVAILABLE Q3</span></div><nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="uppercase transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs px-space-xs text-primary font-semibold" data-path="capabilities" href="#">Capabilities</a><a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs px-space-xs" data-path="selected-work" href="#">Selected Work</a><a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs px-space-xs" data-path="about" href="#">About</a><a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs px-space-xs" data-path="process" href="#">Process</a><a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs px-space-xs" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><button aria-controls="mobile-drawer" aria-expanded="false" aria-label="Open navigation menu" class="md:hidden flex items-center justify-center p-space-xs rounded-lg text-on-surface hover:bg-surface-container hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface" id="mobile-nav-toggle" type="button"><span class="material-symbols-outlined text-[24px]">menu</span></button></div></div></header><div aria-hidden="true" class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm transition-opacity opacity-0 pointer-events-none duration-300 md:hidden" id="mobile-drawer-backdrop"></div><aside aria-label="Mobile Navigation Menu" aria-modal="true" class="fixed top-0 right-0 z-50 h-full w-full sm:w-80 bg-surface shadow-[-4px_0_24px_rgba(0,0,0,0.06)] transform translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col justify-between p-space-lg" id="mobile-drawer" inert="" role="dialog"><div class="flex items-center justify-between pb-space-lg"><span class="font-label-caps text-label-caps uppercase text-on-surface tracking-wider">Navigation</span><button aria-label="Close navigation menu" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface" id="mobile-nav-close" type="button"><span class="material-symbols-outlined text-[24px]">close</span></button></div><nav aria-label="Mobile Primary Navigation" class="flex flex-col gap-space-md py-space-md" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs text-primary font-semibold" data-path="capabilities" href="#">Capabilities</a><a class="font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs" data-path="selected-work" href="#">Selected Work</a><a class="font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs" data-path="about" href="#">About</a><a class="font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs" data-path="process" href="#">Process</a><a class="font-headline-sm text-headline-sm text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT py-space-xs" data-path="contact" href="#">Contact</a></nav><div class="pt-space-lg flex flex-col gap-space-sm"><span class="font-label-code text-label-code text-tertiary">SAN FRANCISCO, CA // REMOTE</span><a class="font-label-code text-label-code text-primary hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT" href="mailto:kai@anderson.dev">kai@anderson.dev</a></div></aside><main class="w-full pt-20 bg-surface min-h-[calc(100vh-20rem)]" id="main-content" tabindex="-1"><div class="flex flex-col w-full">
+<!-- EDITABLE META & HEAD SPECIFICATION NOTICE (Accessible to screen readers & inspectors) -->
+<section aria-label="Editable SEO Configuration Reference" class="sr-only">
+<h2>Site Metadata Configuration (Editable by Developer)</h2>
+<p>Canonical URL: https://[your-domain.com]/</p>
+<p>Title: Kai Anderson — Software Engineer | Full-Stack &amp; E-Commerce Web Applications</p>
+<p>Description: Portfolio of Kai Anderson. Pragmatic software engineering, production full-stack systems, e-commerce storefronts, and relational database architectures.</p>
+<p>Open Graph: type="website", title="Kai Anderson — Software Engineer", url="https://[your-domain.com]/", image="[your-og-image.jpg]"</p>
+</section>
+<!-- HERO SECTION: ARCHITECTURAL EDITORIAL OVERTURE -->
+<section aria-labelledby="hero-title" class="w-full px-margin lg:px-margin-desktop py-space-xl lg:py-24">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Top Status Meta -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-md border-b border-surface-container-highest">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container text-tertiary font-label-code text-label-code">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+            ACTIVE STATUS // AVAILABLE FOR SELECT CONTRACTS
+          </span>
+<span class="hidden sm:inline-block font-label-caps text-label-caps text-on-surface-variant uppercase">
+            [City, State / Remote]
+          </span>
+</div>
+<div class="flex items-center gap-space-md text-tertiary font-label-code text-label-code">
+<span>BUILD: PRODUCTION</span>
+<span>•</span>
+<span>ROLE: FULL-STACK SE</span>
+</div>
+</div>
+<!-- Main Headline Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end pt-space-md">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-primary">
+            Engineering Practice • Practical Architecture
+          </span>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight font-extrabold" id="hero-title">
+            Building reliable web platforms and functional software.
+          </h1>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-md pb-1">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            I am Kai Anderson, a software engineer specialized in end-to-end full-stack development, database schema design, and production-tested e-commerce and booking applications.
+          </p>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<a class="px-space-md py-space-sm rounded bg-on-surface text-surface font-label-caps text-label-caps uppercase tracking-wider hover:bg-primary-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" href="#projects">
+              Explore Selected Work ↓
+            </a>
+<a class="px-space-md py-space-sm rounded bg-surface-container text-on-surface font-label-caps text-label-caps uppercase tracking-wider hover:bg-surface-container-high transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" href="#contact">
+              Start Conversation
+            </a>
+</div>
+</div>
+</div>
+<!-- Hero Core Structural Pillars (Bento Strip) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md mt-space-md pt-space-md">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-code text-label-code">PILLAR_01</span>
+<span class="material-symbols-outlined text-[20px]">layers</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1">Full-Stack Systems</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">End-to-end applications built with clean separation between UI components and backend controllers.</p>
+</div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-code text-label-code">PILLAR_02</span>
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1">Commerce &amp; Bookings</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Transactional storefronts, dynamic inventory handling, cart checkouts, and calendar scheduling.</p>
+</div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-code text-label-code">PILLAR_03</span>
+<span class="material-symbols-outlined text-[20px]">database</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1">Data Modeling</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Normalized schema design, relational integrity, migrations, and deterministic queries.</p>
+</div>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-code text-label-code">PILLAR_04</span>
+<span class="material-symbols-outlined text-[20px]">terminal</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1">Maintainable Code</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Strict types, accessible markup, documented APIs, and reliable deployment pipelines.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 01: CAPABILITIES & DISCIPLINES -->
+<section aria-labelledby="capabilities-title" class="w-full px-margin lg:px-margin-desktop py-space-xl bg-surface-container-low" id="capabilities">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-sm border-b border-surface-container-highest">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">01 // DISCIPLINES</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1" id="capabilities-title">
+            Engineering Capabilities
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          A realistic overview of technologies and architectural domains applied directly to delivered software products.
+        </p>
+</div>
+<!-- Bento Grid for Capabilities -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Large Card: Frontend & Responsive UX -->
+<article class="md:col-span-7 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Frontend Architecture</span>
+<span class="font-label-code text-label-code text-primary bg-primary-fixed px-2 py-0.5 rounded">MODULAR • ACCESSIBLE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Modern Web Interfaces &amp; Responsive State</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Building accessible, performant component trees that render fast and scale gracefully across viewports. Focus on semantic HTML5, clean styling, state management, and strict keyboard navigation compliance without gratuitous bloat.
+            </p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-surface-container">
+<div class="flex flex-wrap gap-space-xs font-label-code text-label-code text-on-surface-variant">
+<span class="px-2 py-1 bg-surface-container rounded">TypeScript</span>
+<span class="px-2 py-1 bg-surface-container rounded">React / Next.js [Editable]</span>
+<span class="px-2 py-1 bg-surface-container rounded">Tailwind CSS</span>
+<span class="px-2 py-1 bg-surface-container rounded">WAI-ARIA Accessibility</span>
+<span class="px-2 py-1 bg-surface-container rounded">State Hydration</span>
+</div>
+</div>
+</article>
+<!-- Medium Card: Backend Services & API Design -->
+<article class="md:col-span-5 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Backend Logic</span>
+<span class="font-label-code text-label-code text-tertiary bg-surface-container px-2 py-0.5 rounded">REST • SERVICES</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">API &amp; Application Logic</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Design and integration of stateless REST APIs, server endpoints, role-based authorization, rate limiting, and webhook dispatching for external payment or transactional email vendors.
+            </p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-surface-container">
+<div class="flex flex-wrap gap-space-xs font-label-code text-label-code text-on-surface-variant">
+<span class="px-2 py-1 bg-surface-container rounded">Node.js / Express [Editable]</span>
+<span class="px-2 py-1 bg-surface-container rounded">RESTful Routes</span>
+<span class="px-2 py-1 bg-surface-container rounded">Auth &amp; Session Tokens</span>
+<span class="px-2 py-1 bg-surface-container rounded">Webhook Handlers</span>
+</div>
+</div>
+</article>
+<!-- Small Card: Relational Databases -->
+<article class="md:col-span-4 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Storage &amp; Models</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Relational Schemas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Structuring tables, foreign key constraints, indexes, and queries in PostgreSQL / MySQL. Ensuring transactional safety for checkout and booking entities.
+            </p>
+</div>
+<div class="mt-space-md flex flex-wrap gap-space-xs font-label-code text-label-code text-tertiary">
+<span class="px-2 py-1 bg-surface-container rounded">PostgreSQL</span>
+<span class="px-2 py-1 bg-surface-container rounded">Prisma / ORM</span>
+<span class="px-2 py-1 bg-surface-container rounded">Migrations</span>
+</div>
+</article>
+<!-- Small Card: E-Commerce Architectures -->
+<article class="md:col-span-4 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Transactional Flow</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">E-Commerce Systems</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Product catalog modeling, product variants, persistent cart sessions, coupon mechanics, and automated inventory reconciliation across multi-vendor channels.
+            </p>
+</div>
+<div class="mt-space-md flex flex-wrap gap-space-xs font-label-code text-label-code text-tertiary">
+<span class="px-2 py-1 bg-surface-container rounded">Stripe / Gateways</span>
+<span class="px-2 py-1 bg-surface-container rounded">Order Splitting</span>
+<span class="px-2 py-1 bg-surface-container rounded">Cart Logic</span>
+</div>
+</article>
+<!-- Small Card: Infrastructure & CI/CD -->
+<article class="md:col-span-4 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Operations</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Deployment &amp; Quality</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Automated testing suites, GitHub Actions pipelines, container builds, and edge hosting configurations with clear environment variable governance.
+            </p>
+</div>
+<div class="mt-space-md flex flex-wrap gap-space-xs font-label-code text-label-code text-tertiary">
+<span class="px-2 py-1 bg-surface-container rounded">Docker</span>
+<span class="px-2 py-1 bg-surface-container rounded">GitHub Actions</span>
+<span class="px-2 py-1 bg-surface-container rounded">Vercel / Linux VPS</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- SECTION 02: SELECTED VERIFIED PROJECTS -->
+<section aria-labelledby="projects-title" class="w-full px-margin lg:px-margin-desktop py-space-xl" id="projects">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-sm border-b border-surface-container-highest">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">02 // VERIFIED CASE STUDIES</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1" id="projects-title">
+            Selected Applications
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Three production web systems engineered with strict UX clarity, tested scheduling flows, and secure transaction pipelines.
+        </p>
+</div>
+<div class="flex flex-col gap-space-xl">
+<!-- PROJECT 1: BOOK DRIVER ANNA -->
+<article class="bg-surface-container-lowest rounded p-space-md lg:p-space-lg shadow-sm flex flex-col lg:flex-row gap-space-lg items-stretch">
+<!-- Text Specifications -->
+<div class="w-full lg:w-1/2 flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-primary uppercase font-bold">PROJECT 01 // PRODUCTION SYSTEM</span>
+<span class="font-label-caps text-label-caps text-tertiary bg-surface-container px-2 py-1 rounded">TRANSPORT &amp; EDUCATION</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Book Driver Anna</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                A unified reservation and operations platform built for private vehicle rentals, dedicated chauffeur booking, and an accredited driving instruction school. Provides custom calendar slot availability algorithms, driver assignment workflows, and client confirmation delivery.
+              </p>
+<div class="space-y-2 pt-space-xs">
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Interactive vehicle class picker with real-time rate calculation based on trip duration.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Calendar scheduling module preventing double-booking across independent instructors.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Automated customer booking confirmation dispatches and administrative status board.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-surface-container flex flex-col gap-space-sm">
+<div class="flex flex-wrap gap-space-xs font-label-code text-label-code text-on-surface-variant">
+<span class="px-2 py-0.5 bg-surface-container rounded">Full-Stack Web Application</span>
+<span class="px-2 py-0.5 bg-surface-container rounded">Booking &amp; Scheduling Engine</span>
+<span class="px-2 py-0.5 bg-surface-container rounded">[Editable Stack: React / Node.js]</span>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs">
+<a class="font-label-caps text-label-caps text-primary hover:underline uppercase tracking-wider flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#contact">
+                  Request Case Study Walkthrough <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Visual Showcase Preview (Bento Inset) -->
+<div class="w-full lg:w-1/2 bg-surface-container-low rounded p-space-md flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-highest text-tertiary">
+<span class="font-label-code text-label-code uppercase">UI Component: Reservation Matrix</span>
+<span class="font-label-code text-label-code">LIVE MODULE VIEW</span>
+</div>
+<!-- Mock Component Frame -->
+<div class="my-space-md bg-surface-container-lowest rounded shadow-sm p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Vehicle Selection &amp; Tier</span>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-primary-fixed text-primary">TIER 02 // DUAL-CONTROL</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded bg-surface border border-primary/20 flex flex-col gap-1">
+<span class="font-label-code text-label-code text-tertiary">SEDAN // INSTRUCTION</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Dual-Control VW Golf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">School Certified • Automatic</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container flex flex-col gap-1 opacity-70">
+<span class="font-label-code text-label-code text-tertiary">PREMIUM // CHAUFFEUR</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Executive Van</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">7 Passenger • Dedicated Driver</span>
+</div>
+</div>
+<!-- Simplified Availability Timeline SVG -->
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-code text-label-code text-tertiary uppercase">Available Time Slots • Selected Date</span>
+<div class="grid grid-cols-4 gap-2 text-center font-label-code text-label-code">
+<span class="py-1.5 rounded bg-surface-container text-tertiary">08:00 AM</span>
+<span class="py-1.5 rounded bg-primary text-on-primary font-bold">10:30 AM</span>
+<span class="py-1.5 rounded bg-surface-container text-tertiary">01:00 PM</span>
+<span class="py-1.5 rounded bg-surface-container text-tertiary">03:30 PM</span>
+</div>
+</div>
+</div>
+<!-- Inset Image Placeholder -->
+<div class="relative w-full h-44 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Clean and minimal user interface dashboard preview showing vehicle booking calendar, instructor assignment roster, and sleek vehicle profile cards in a crisp editorial layout with subtle blue accents and warm off-white panels." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4V-FBLV9lIrz5tZlgYjrG-XZ_L9sVjTNv5X6I2sV0-2wXBjYNDek5QVmCGQshra7m1rMvNLZNu4UFPdCrWXPCAHaOsUOtr-CguiqnPOUW8PLc1tbRr7pOILOvcl_FpflelhpNhpBUD-l7pUfrShwZnGh_88EHUmgydzwpn9mgT_YiScgn5WLvM_O-49hkV9ZI5AuT_7lr2BdRz7lgNL2q3WpsOy90BMCdidagC8A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/50 to-transparent flex items-end p-space-sm">
+<span class="font-label-code text-label-code text-surface uppercase">Driver Anna Booking &amp; Fleet Management Interface</span>
+</div>
+</div>
+</div>
+</article>
+<!-- PROJECT 2: AXDORO -->
+<article class="bg-surface-container-lowest rounded p-space-md lg:p-space-lg shadow-sm flex flex-col lg:flex-row-reverse gap-space-lg items-stretch">
+<!-- Text Specifications -->
+<div class="w-full lg:w-1/2 flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-primary uppercase font-bold">PROJECT 02 // PRODUCTION STOREFRONT</span>
+<span class="font-label-caps text-label-caps text-tertiary bg-surface-container px-2 py-1 rounded">RETAIL &amp; COMMERCE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Axdoro Clothing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Contemporary apparel e-commerce storefront delivering high-density editorial product lookbooks, quick-view inventory states, real-time SKU variant selection (size, cut, colorway), and an optimized micro-cart with frictionless checkout handoff.
+              </p>
+<div class="space-y-2 pt-space-xs">
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Fast product filter and facet engine by collection, fabric, and sizing availability.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Instant slide-over shopping bag drawer with local storage persistence and subtotal calculation.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Optimized asset delivery pipeline for rapid lookbook rendering and low cumulative layout shift.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-surface-container flex flex-col gap-space-sm">
+<div class="flex flex-wrap gap-space-xs font-label-code text-label-code text-on-surface-variant">
+<span class="px-2 py-0.5 bg-surface-container rounded">E-Commerce Storefront</span>
+<span class="px-2 py-0.5 bg-surface-container rounded">Product Catalogue &amp; Cart</span>
+<span class="px-2 py-0.5 bg-surface-container rounded">[Editable Stack: TypeScript / Tailwind]</span>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs">
+<a class="font-label-caps text-label-caps text-primary hover:underline uppercase tracking-wider flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#contact">
+                  Inspect Store Architecture <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Visual Showcase Preview -->
+<div class="w-full lg:w-1/2 bg-surface-container-low rounded p-space-md flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-highest text-tertiary">
+<span class="font-label-code text-label-code uppercase">UI Component: Lookbook &amp; Variant Matrix</span>
+<span class="font-label-code text-label-code">STOREFRONT PREVIEW</span>
+</div>
+<div class="my-space-md bg-surface-container-lowest rounded shadow-sm p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-code text-label-code text-tertiary uppercase">SEASON 04 // APPAREL</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Oversized Structured Wool Trench</h4>
+</div>
+<span class="font-label-code text-label-code font-bold text-on-surface">$280.00 USD</span>
+</div>
+<!-- Sizing & Cart UI Mock -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-tertiary">AVAILABLE SIZES:</span>
+<span class="text-primary">SIZE GUIDE (CM)</span>
+</div>
+<div class="flex gap-2 font-label-code text-label-code">
+<span class="w-10 h-8 rounded bg-surface-container flex items-center justify-center text-tertiary">XS</span>
+<span class="w-10 h-8 rounded bg-surface-container flex items-center justify-center text-tertiary">S</span>
+<span class="w-10 h-8 rounded bg-on-surface text-surface font-bold flex items-center justify-center">M</span>
+<span class="w-10 h-8 rounded bg-surface-container flex items-center justify-center text-tertiary">L</span>
+<span aria-disabled="true" class="w-10 h-8 rounded bg-surface-container-highest flex items-center justify-center text-outline line-through">XL</span>
+</div>
+</div>
+</div>
+<!-- Inset Image Placeholder -->
+<div class="relative w-full h-44 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High fashion editorial clothing e-commerce mockups showing structured coats and trousers arranged in a modern grid with minimalist typography, clean white margins, subtle grey borders, and refined product photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT_cbtat47lFCRn8ZIGHZuDhLQfu6ZYh7_tqVN-NDtozwFxlhTZjStIGGah9LtC-r8l3-2p-6mK0kmhNrduAudmAI-sH7bGJ-x3NIUiDkUE3JeHF5V707gaiGyGMTjQZSGp5gtyQoFAQgXXmTKmBHEQCEgXsbAms068l3YQOp06Iwy8-14ipxxxHUMRMGN3zc1AmT8dHz8bzC2dm4EIkWn0C2Oo7c7KscG9IeqZU0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/50 to-transparent flex items-end p-space-sm">
+<span class="font-label-code text-label-code text-surface uppercase">Axdoro Dynamic Lookbook &amp; Cart Architecture</span>
+</div>
+</div>
+</div>
+</article>
+<!-- PROJECT 3: TOPGUD -->
+<article class="bg-surface-container-lowest rounded p-space-md lg:p-space-lg shadow-sm flex flex-col lg:flex-row gap-space-lg items-stretch">
+<!-- Text Specifications -->
+<div class="w-full lg:w-1/2 flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-primary uppercase font-bold">PROJECT 03 // MULTI-TENANT MARKETPLACE</span>
+<span class="font-label-caps text-label-caps text-tertiary bg-surface-container px-2 py-1 rounded">ECOMMERCE INFRASTRUCTURE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Topgud Marketplace</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                A multi-vendor e-commerce marketplace engineered to handle distinct seller store fronts within a single unified catalogue. Features multi-seller cart order partitioning, vendor payout tracking, store commission calculation, and unified shipment tracking.
+              </p>
+<div class="space-y-2 pt-space-xs">
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Automated checkout order split into sub-orders for each independent merchant.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Vendor management dashboard for catalogue sync, pricing rules, and shipping fulfillment.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Normalized relational database handling multi-tiered commission rates and tax jurisdictions.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-surface-container flex flex-col gap-space-sm">
+<div class="flex flex-wrap gap-space-xs font-label-code text-label-code text-on-surface-variant">
+<span class="px-2 py-0.5 bg-surface-container rounded">Multi-Vendor Marketplace</span>
+<span class="px-2 py-0.5 bg-surface-container rounded">Seller Management System</span>
+<span class="px-2 py-0.5 bg-surface-container rounded">[Editable Stack: Relational SQL / Node API]</span>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs">
+<a class="font-label-caps text-label-caps text-primary hover:underline uppercase tracking-wider flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#contact">
+                  Review Multi-Vendor Engine <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Visual Showcase Preview -->
+<div class="w-full lg:w-1/2 bg-surface-container-low rounded p-space-md flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-highest text-tertiary">
+<span class="font-label-code text-label-code uppercase">UI Component: Multi-Seller Cart Splitting</span>
+<span class="font-label-code text-label-code">CHECKOUT PIPELINE</span>
+</div>
+<div class="my-space-md bg-surface-container-lowest rounded shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-2 border-b border-surface-container">
+<span class="font-label-code text-label-code text-primary font-bold">ORDER DISPATCH MATRIX</span>
+<span class="font-label-code text-label-code text-tertiary">2 VENDORS // 1 TRANSACTION</span>
+</div>
+<!-- Vendor 1 Sub-Cart -->
+<div class="p-space-sm rounded bg-surface-container-low flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-code font-label-code">
+<span class="font-semibold text-on-surface">VENDOR A • Studio Nordic</span>
+<span class="text-tertiary">Fulfillment: Direct Courier</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">1x Minimalist Desk Lamp • $145.00</span>
+</div>
+<!-- Vendor 2 Sub-Cart -->
+<div class="p-space-sm rounded bg-surface-container-low flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-code font-label-code">
+<span class="font-semibold text-on-surface">VENDOR B • Craft Ceramics</span>
+<span class="text-tertiary">Fulfillment: Express Air</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2x Handcrafted Stoneware Mugs • $64.00</span>
+</div>
+</div>
+<!-- Inset Image Placeholder -->
+<div class="relative w-full h-44 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Technical dashboard screen showing multi-vendor e-commerce marketplace administration panel, order splitting diagrams, merchant payout tables, and clean tabular data with precise typography and subtle blue status badges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBunT17F43XqRZmp-eW5pWaQwF7-scm1ZQZCJdA0xERN74DBLA5JMKzZpNJ6k6OPCLDXwAFpFLvpILZOT5QLrSnmVe85Onw6eo7Dt1m_2jOd6qRjrR_L2FIXt4T9AbH_uS0JsHSR7Gu1bhwF7O7AWdxXTESFsDAqC8FTSR1pNAtqoUFQQse1SmfPqvS2BWbgPfGf6pFAUTJVIRfbAfkkAEcg1_sutqKJCyk5vT52Vk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/50 to-transparent flex items-end p-space-sm">
+<span class="font-label-code text-label-code text-surface uppercase">Topgud Vendor Settlement &amp; Dispatch Console</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- SECTION 03: ABOUT & ENGINEERING PHILOSOPHY -->
+<section aria-labelledby="about-title" class="w-full px-margin lg:px-margin-desktop py-space-xl bg-surface-container-low" id="about">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-sm border-b border-surface-container-highest">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">03 // ABOUT &amp; PHILOSOPHY</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1" id="about-title">
+            Engineering Principles
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Pragmatic software delivery grounded in predictable code, honest requirements, and user empathy.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<!-- Portrait & Personal Information Card -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-md">
+<!-- Headshot Placeholder Frame -->
+<div class="relative w-full aspect-square max-h-80 rounded overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Editorial portrait of Kai Anderson, a thoughtful software engineer in a well-lit minimalist studio with neutral backdrop, natural daylight, dressed in crisp dark clothing, looking directly at the camera with authentic professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAebGMRfHVNsqIXCmebHgqmWnhyJiZb7iPb6wCcp1n8ITLA7tzGA24aXShZmIooAAv6ss2MbjI7gw2hpG7feFa9LFSILGlAXZroJpxDI0Sv4I2lA88VAZ4ncuaRMmXpJIMgVCpRmRBU4fx1W2yll1x4kRu2dttDEoeDfGPvfFxeYeg7Yw6rma6ucrhdejZgHzm1ixHiGy7dFanB-6LMwVKj6dhhjHB4F3PMEBh7m-Y"/>
+<div class="absolute bottom-2 left-2 px-2 py-1 rounded bg-surface/90 backdrop-blur font-label-code text-label-code text-on-surface">
+                KAI ANDERSON // SOFTWARE ENGINEER
+              </div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Location &amp; Work Model</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">[City, State / Remote Available]</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Open to contract engagements, technical consulting, and select full-time product team roles.
+              </p>
+</div>
+</div>
+<div class="pt-space-md border-t border-surface-container flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Technical Links</span>
+<div class="flex flex-wrap gap-space-sm font-label-code text-label-code">
+<a class="text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="[GitHub URL]" rel="noopener noreferrer" target="_blank">[GitHub URL]</a>
+<span class="text-outline-variant">•</span>
+<a class="text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="[LinkedIn URL]" rel="noopener noreferrer" target="_blank">[LinkedIn URL]</a>
+<span class="text-outline-variant">•</span>
+<a class="text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="[Read.cv URL]" rel="noopener noreferrer" target="_blank">[Read.cv URL]</a>
+</div>
+</div>
+</div>
+<!-- Beliefs & Technical Interests -->
+<div class="lg:col-span-7 flex flex-col justify-between gap-space-md">
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-code text-label-code text-primary uppercase">HONEST APPROACH</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">No Vanity Metrics. Just Solid Software.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              I believe modern web development is frequently burdened by premature abstraction, synthetic marketing metrics, and fragile dependency towers. My priority on every engagement is creating clear, readable codebases that can be handed off to any competent engineer with zero guesswork.
+            </p>
+</div>
+<!-- 3 Pragmatic Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<span class="font-label-code text-label-code text-tertiary">01 // CLARITY</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Boring Tech First</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Choosing battle-tested foundational tools that solve immediate project needs without operational fragility.
+              </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<span class="font-label-code text-label-code text-tertiary">02 // INTEGRITY</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Data Correctness</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Guaranteed schema consistency, validation at both front and back edges, and error states that explain reality.
+              </p>
+</div>
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<span class="font-label-code text-label-code text-tertiary">03 // ACCESSIBILITY</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Universal UX</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Accessible forms, responsive viewports, readable color contrast, and functional keyboard control.
+              </p>
+</div>
+</div>
+<!-- Current Technical Interests -->
+<div class="p-space-md rounded bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Current Engineering Exploration</span>
+<p class="font-body-md text-body-md text-on-surface">
+              Recently deepening work in offline-first SQLite synchronization for small business POS clients, Web Workers for heavy client-side filtering, and schema generation tooling.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 04: HOW WE BUILD TOGETHER (TRANSPARENT 4-STAGE LIFECYCLE) -->
+<section aria-labelledby="process-title" class="w-full px-margin lg:px-margin-desktop py-space-xl" id="process">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-sm border-b border-surface-container-highest">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">04 // TRANSPARENT LIFECYCLE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1" id="process-title">
+            How We Build Together
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          A predictable, milestone-driven workflow from scope definition to production release.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Step 1 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-code text-label-code text-primary font-bold">PHASE 01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Scope &amp; Data Schema</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              We define clear user journeys, entity relationships, boundary edge cases, and API contracts before generating code.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container text-tertiary font-label-code text-label-code">
+            Deliverable: Schema Doc &amp; Technical Spec
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-code text-label-code text-primary font-bold">PHASE 02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Functional Prototype</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              A rapid interactive milestone to confirm real interface ergonomics, layout rhythm, state management, and user interaction flow.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container text-tertiary font-label-code text-label-code">
+            Deliverable: Staging Link &amp; Core Views
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-code text-label-code text-primary font-bold">PHASE 03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Core Integration</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Full backend endpoint integration, database migrations, checkout and authentication routines, and accessibility audit.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container text-tertiary font-label-code text-label-code">
+            Deliverable: End-to-End Functional App
+          </div>
+</div>
+<!-- Step 4 -->
+<div class="p-space-lg rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-code text-label-code text-primary font-bold">PHASE 04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Deployment &amp; Hand-off</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Configuring live hosting, domain DNS, telemetry logs, repository cleanup, and thorough developer documentation.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container text-tertiary font-label-code text-label-code">
+            Deliverable: Production Deployment &amp; Repo
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 05: CONTACT & PROTOTYPE FORM WITH DIRECT EMAIL FALLBACK -->
+<section aria-labelledby="contact-title" class="w-full px-margin lg:px-margin-desktop py-space-xl bg-surface-container-low" id="contact">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-sm border-b border-surface-container-highest">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">05 // INQUIRY TERMINAL</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1" id="contact-title">
+            Initiate Conversation
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Whether you have a specific build in mind or require technical architecture guidance, let’s discuss details honestly.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left: Direct Contact Information (Honest Fallback) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-md">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">DIRECT COMMUNICATION</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">Guaranteed Email Dispatch</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                For urgent project scopes, direct correspondence is always welcomed. Click the link below or write directly from your email client:
+              </p>
+</div>
+<!-- Prominent Direct Email Link -->
+<div class="p-space-md rounded bg-surface-container flex flex-col gap-1">
+<span class="font-label-code text-label-code text-tertiary uppercase">Primary Direct Email:</span>
+<a class="font-headline-sm text-headline-sm text-primary hover:underline break-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="mailto:[your-email@example.com]">
+                [your-email@example.com]
+              </a>
+<span class="font-body-sm text-body-sm text-tertiary mt-1">
+                Typical response time: Within 24-48 business hours.
+              </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">Engineering Channels</span>
+<div class="flex flex-col gap-1 font-label-code text-label-code text-on-surface">
+<p>Location: <span class="text-on-surface-variant">[City, State / Remote]</span></p>
+<p>GitHub: <a class="text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="[GitHub URL]" rel="noopener noreferrer" target="_blank">[GitHub URL]</a></p>
+<p>LinkedIn: <a class="text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="[LinkedIn URL]" rel="noopener noreferrer" target="_blank">[LinkedIn URL]</a></p>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-surface-container flex items-center gap-space-sm text-tertiary">
+<span class="material-symbols-outlined text-[20px] text-primary">verified</span>
+<span class="font-body-sm text-body-sm">Available for selective contracts and collaborations.</span>
+</div>
+</div>
+<!-- Right: Client-side Interactive Prototype Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<!-- Explicit Prototype Badge -->
+<div class="flex flex-wrap items-center justify-between gap-2 pb-space-sm border-b border-surface-container">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-amber-100 text-amber-900 font-label-code text-label-code font-bold">
+<span class="material-symbols-outlined text-[16px]">info</span>
+              PROTOTYPE FORM — REQUIRES BACKEND ENDPOINT
+            </span>
+<span class="font-label-code text-label-code text-tertiary">NO REAL DATA PERSISTED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            This prototype demonstrates client-side accessible validation, loading states, and error handling. For immediate project inquiries, please use the direct email link on the left.
+          </p>
+<!-- Accessible Alert Region -->
+<div aria-live="polite" class="hidden p-space-md rounded font-body-sm text-body-sm" id="form-alert" role="alert"></div>
+<!-- The Form -->
+<form class="flex flex-col gap-space-md" id="prototype-contact-form" novalidate="">
+<!-- Field: Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface" for="contact-name">
+                Your Name <span aria-hidden="true" class="text-error">*</span>
+</label>
+<input aria-describedby="name-error" aria-required="true" class="w-full px-space-md py-space-sm rounded bg-surface border border-surface-container-highest text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="contact-name" name="name" placeholder="e.g. Alex Vance" required="" type="text"/>
+<span class="hidden text-error font-body-sm text-body-sm" id="name-error" role="alert">Please provide your name.</span>
+</div>
+<!-- Field: Email -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface" for="contact-email">
+                Email Address <span aria-hidden="true" class="text-error">*</span>
+</label>
+<input aria-describedby="email-error" aria-required="true" class="w-full px-space-md py-space-sm rounded bg-surface border border-surface-container-highest text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="contact-email" name="email" placeholder="name@company.com" required="" type="email"/>
+<span class="hidden text-error font-body-sm text-body-sm" id="email-error" role="alert">Please enter a valid email address.</span>
+</div>
+<!-- Field: Project Type Selection -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface" for="contact-type">
+                Project Category
+              </label>
+<select class="w-full px-space-md py-space-sm rounded bg-surface border border-surface-container-highest text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="contact-type" name="projectType">
+<option value="ecommerce">E-Commerce Storefront / Platform</option>
+<option value="fullstack">Full-Stack Application &amp; API</option>
+<option value="database">Database Architecture &amp; Schemas</option>
+<option value="consulting">Technical Consulting / Code Review</option>
+<option value="other">Other Inquiry</option>
+</select>
+</div>
+<!-- Field: Message Scope -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface" for="contact-message">
+                Project Scope or Question <span aria-hidden="true" class="text-error">*</span>
+</label>
+<textarea aria-describedby="message-error" aria-required="true" class="w-full px-space-md py-space-sm rounded bg-surface border border-surface-container-highest text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary resize-y" id="contact-message" name="message" placeholder="Briefly describe what you're looking to build, expected timelines, or technical specifications..." required="" rows="4"></textarea>
+<span class="hidden text-error font-body-sm text-body-sm" id="message-error" role="alert">Please include a message describing your inquiry.</span>
+</div>
+<!-- Submit Button & Fallback Notice -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pt-space-xs">
+<button class="px-space-lg py-space-sm rounded bg-primary-container text-on-primary font-label-caps text-label-caps uppercase tracking-wider hover:bg-primary transition-colors flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" id="submit-button" type="submit">
+<span id="btn-text">Test Form Dispatch</span>
+<span class="hidden material-symbols-outlined animate-spin text-[18px]" id="btn-spinner">progress_activity</span>
+</button>
+<span class="font-label-code text-label-code text-tertiary">
+                Mock Simulation • Accessible Demo
+              </span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- JAVASCRIPT: ACCESSIBLE CLIENT-SIDE PROTOTYPE FORM LOGIC -->
+<script>
+    (function initContactPrototype() {
+      const form = document.getElementById('prototype-contact-form');
+      if (!form) return;
+
+      const nameInput = document.getElementById('contact-name');
+      const emailInput = document.getElementById('contact-email');
+      const msgInput = document.getElementById('contact-message');
+
+      const nameError = document.getElementById('name-error');
+      const emailError = document.getElementById('email-error');
+      const msgError = document.getElementById('message-error');
+
+      const alertBox = document.getElementById('form-alert');
+      const submitBtn = document.getElementById('submit-button');
+      const btnText = document.getElementById('btn-text');
+      const btnSpinner = document.getElementById('btn-spinner');
+
+      function validateEmail(val) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        
+        // Reset Error Visuals
+        let isValid = true;
+        nameError.classList.add('hidden');
+        emailError.classList.add('hidden');
+        msgError.classList.add('hidden');
+        alertBox.classList.add('hidden');
+        alertBox.className = 'hidden p-space-md rounded font-body-sm text-body-sm';
+
+        if (!nameInput.value.trim()) {
+          nameError.classList.remove('hidden');
+          nameInput.focus();
+          isValid = false;
+        }
+
+        if (!validateEmail(emailInput.value.trim())) {
+          emailError.classList.remove('hidden');
+          if (isValid) emailInput.focus();
+          isValid = false;
+        }
+
+        if (!msgInput.value.trim()) {
+          msgError.classList.remove('hidden');
+          if (isValid) msgInput.focus();
+          isValid = false;
+        }
+
+        if (!isValid) {
+          alertBox.textContent = 'Please correct the highlighted errors before testing form submission.';
+          alertBox.classList.remove('hidden');
+          alertBox.classList.add('bg-error-container', 'text-on-error-container');
+          return;
+        }
+
+        // Simulating Prototype Client State
+        submitBtn.setAttribute('disabled', 'true');
+        btnSpinner.classList.remove('hidden');
+        btnText.textContent = 'Simulating Request...';
+
+        setTimeout(() => {
+          submitBtn.removeAttribute('disabled');
+          btnSpinner.classList.add('hidden');
+          btnText.textContent = 'Test Form Dispatch';
+
+          // Honest Prototype Confirmation Notice
+          alertBox.innerHTML = '<strong>[Prototype Notice]</strong> Client validation passed. This form does not persist messages without an active backend endpoint. Please reach out directly to <a href="mailto:[your-email@example.com]" class="underline font-bold">[your-email@example.com]</a> for real correspondence.';
+          alertBox.classList.remove('hidden');
+          alertBox.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+          
+          form.reset();
+        }, 1100);
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="w-full px-margin lg:px-margin-desktop py-space-xl flex flex-col gap-space-lg"><div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-start"><div class="md:col-span-5 flex flex-col gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">KAI ANDERSON</span><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Architectural frontend systems, creative engineering, and high-performance WebGL interfaces.</p></div><div class="md:col-span-4 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-tertiary uppercase">Location &amp; Dispatch</span><p class="font-label-code text-label-code text-on-surface">San Francisco, CA / Global UTC-8</p><a class="font-label-code text-label-code text-primary hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT w-fit" href="mailto:kai@anderson.dev">kai@anderson.dev</a></div><div class="md:col-span-3 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-tertiary uppercase">Network Directory</span><div class="flex flex-col gap-space-xs"><a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT w-fit" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT w-fit" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface rounded-DEFAULT w-fit" href="https://bsky.app" rel="noopener noreferrer" target="_blank">Bluesky ↗</a></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm text-on-surface-variant font-label-caps text-label-caps uppercase"><p>© 2024 Kai Anderson. Engineered with precision.</p><p class="text-tertiary font-label-code text-label-code lowercase">v4.1.2-build.2024</p></div></div></footer><script>(function(){const toggle=document.getElementById('mobile-nav-toggle');const close=document.getElementById('mobile-nav-close');const drawer=document.getElementById('mobile-drawer');const backdrop=document.getElementById('mobile-drawer-backdrop');function openDrawer(){drawer.removeAttribute('inert');drawer.classList.remove('translate-x-full');backdrop.classList.remove('opacity-0','pointer-events-none');backdrop.classList.add('opacity-100');toggle.setAttribute('aria-expanded','true');close.focus();}function closeDrawer(){drawer.setAttribute('inert','');drawer.classList.add('translate-x-full');backdrop.classList.remove('opacity-100');backdrop.classList.add('opacity-0','pointer-events-none');toggle.setAttribute('aria-expanded','false');toggle.focus();}if(toggle&&close&&drawer&&backdrop){toggle.addEventListener('click',openDrawer);close.addEventListener('click',closeDrawer);backdrop.addEventListener('click',closeDrawer);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeDrawer();}});}})();</script></body></html>
