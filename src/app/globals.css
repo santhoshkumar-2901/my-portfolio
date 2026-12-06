@@ -1,0 +1,300 @@
+@import "tailwindcss";
+
+:root {
+  /* Reference Editorial Colour Identity (08-design-system.png) */
+  --color-surface: #f5f4f0;
+  --color-surface-dim: #e0dfd9;
+  --color-surface-bright: #f5f4f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #ecebe6;
+  --color-surface-container: #e8eae4;
+  --color-surface-container-high: #e0e2dc;
+  --color-surface-container-highest: #d5d8d1;
+  --color-surface-variant: #e8eae4;
+  --color-surface-tint: #101d20;
+
+  --color-on-surface: #101d20;
+  --color-on-surface-variant: #3c4a4d;
+  --color-inverse-surface: #101d20;
+  --color-inverse-on-surface: #f5f4f0;
+
+  --color-outline: #6c7a7d;
+  --color-outline-variant: #c8ccc4;
+
+  --color-primary: #101d20;
+  --color-on-primary: #f5f4f0;
+  --color-primary-container: #d0ff47;
+  --color-on-primary-container: #101d20;
+  --color-inverse-primary: #d0ff47;
+  --color-primary-fixed: #d0ff47;
+  --color-primary-fixed-dim: #bbf54a;
+  --color-on-primary-fixed: #101d20;
+  --color-on-primary-fixed-variant: #101d20;
+
+  --color-lime: #d0ff47;
+
+  --color-secondary: #3c4a4d;
+  --color-on-secondary: #f5f4f0;
+  --color-secondary-container: #e8eae4;
+  --color-on-secondary-container: #101d20;
+  --color-secondary-fixed: #e8eae4;
+  --color-secondary-fixed-dim: #d5d8d1;
+  --color-on-secondary-fixed: #101d20;
+  --color-on-secondary-fixed-variant: #3c4a4d;
+
+  --color-tertiary: #4e5d60;
+  --color-on-tertiary: #f5f4f0;
+  --color-tertiary-container: #223236;
+  --color-on-tertiary-container: #f5f4f0;
+  --color-tertiary-fixed: #e8eae4;
+  --color-tertiary-fixed-dim: #cfd3cd;
+  --color-on-tertiary-fixed: #101d20;
+  --color-on-tertiary-fixed-variant: #3c4a4d;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-background: #f5f4f0;
+  --color-on-background: #101d20;
+}
+
+@theme inline {
+  --color-surface: var(--color-surface);
+  --color-surface-dim: var(--color-surface-dim);
+  --color-surface-bright: var(--color-surface-bright);
+  --color-surface-container-lowest: var(--color-surface-container-lowest);
+  --color-surface-container-low: var(--color-surface-container-low);
+  --color-surface-container: var(--color-surface-container);
+  --color-surface-container-high: var(--color-surface-container-high);
+  --color-surface-container-highest: var(--color-surface-container-highest);
+  --color-surface-variant: var(--color-surface-variant);
+  --color-surface-tint: var(--color-surface-tint);
+
+  --color-on-surface: var(--color-on-surface);
+  --color-on-surface-variant: var(--color-on-surface-variant);
+  --color-inverse-surface: var(--color-inverse-surface);
+  --color-inverse-on-surface: var(--color-inverse-on-surface);
+
+  --color-outline: var(--color-outline);
+  --color-outline-variant: var(--color-outline-variant);
+
+  --color-primary: var(--color-primary);
+  --color-on-primary: var(--color-on-primary);
+  --color-primary-container: var(--color-primary-container);
+  --color-on-primary-container: var(--color-on-primary-container);
+  --color-inverse-primary: var(--color-inverse-primary);
+  --color-primary-fixed: var(--color-primary-fixed);
+  --color-primary-fixed-dim: var(--color-primary-fixed-dim);
+  --color-on-primary-fixed: var(--color-on-primary-fixed);
+  --color-on-primary-fixed-variant: var(--color-on-primary-fixed-variant);
+  --color-lime: var(--color-lime);
+
+  --color-secondary: var(--color-secondary);
+  --color-on-secondary: var(--color-on-secondary);
+  --color-secondary-container: var(--color-secondary-container);
+  --color-on-secondary-container: var(--color-on-secondary-container);
+  --color-secondary-fixed: var(--color-secondary-fixed);
+  --color-secondary-fixed-dim: var(--color-secondary-fixed-dim);
+  --color-on-secondary-fixed: var(--color-on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--color-on-secondary-fixed-variant);
+
+  --color-tertiary: var(--color-tertiary);
+  --color-on-tertiary: var(--color-on-tertiary);
+  --color-tertiary-container: var(--color-tertiary-container);
+  --color-on-tertiary-container: var(--color-on-tertiary-container);
+  --color-tertiary-fixed: var(--color-tertiary-fixed);
+  --color-tertiary-fixed-dim: var(--color-tertiary-fixed-dim);
+  --color-on-tertiary-fixed: var(--color-on-tertiary-fixed);
+  --color-on-tertiary-fixed-variant: var(--color-on-tertiary-fixed-variant);
+
+  --color-error: var(--color-error);
+  --color-on-error: var(--color-on-error);
+  --color-error-container: var(--color-error-container);
+  --color-on-error-container: var(--color-on-error-container);
+
+  --color-background: var(--color-background);
+  --color-on-background: var(--color-on-background);
+
+  /* Sharp Architectural Border Radii */
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 4px;
+  --radius-full: 9999px;
+
+  /* Spacing Tokens */
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+  --spacing-section-y: 4rem;
+  --spacing-section-y-desktop: 6rem;
+  --spacing-gutter: 1.25rem;
+  --spacing-gutter-desktop: 1.5rem;
+  --spacing-margin: 1.25rem;
+  --spacing-margin-desktop: 4rem;
+
+  /* Font Families */
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --font-display-hero: var(--font-playfair), Georgia, serif;
+  --font-display-hero-mobile: var(--font-playfair), Georgia, serif;
+  --font-headline-lg: var(--font-playfair), Georgia, serif;
+  --font-headline-lg-mobile: var(--font-playfair), Georgia, serif;
+  --font-headline-md: var(--font-playfair), Georgia, serif;
+  --font-headline-sm: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body-lg: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body-md: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body-sm: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-label-code: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-label-caps: var(--font-hanken-grotesk), ui-sans-serif, system-ui, sans-serif;
+
+  /* Typography Scale */
+  --text-display-hero: clamp(2.85rem, 4.8vw + 1.25rem, 5.25rem);
+  --text-display-hero--line-height: 1.02;
+  --text-display-hero--letter-spacing: -0.025em;
+  --text-display-hero--font-weight: 500;
+
+  --text-display-hero-mobile: clamp(2.25rem, 8vw, 3rem);
+  --text-display-hero-mobile--line-height: 1.05;
+  --text-display-hero-mobile--letter-spacing: -0.02em;
+  --text-display-hero-mobile--font-weight: 500;
+
+  --text-headline-lg: clamp(2.125rem, 2.8vw + 1rem, 3.35rem);
+  --text-headline-lg--line-height: 1.08;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg--font-weight: 500;
+
+  --text-headline-lg-mobile: 2rem;
+  --text-headline-lg-mobile--line-height: 1.12;
+  --text-headline-lg-mobile--letter-spacing: -0.02em;
+  --text-headline-lg-mobile--font-weight: 500;
+
+  --text-headline-md: 1.625rem;
+  --text-headline-md--line-height: 1.2;
+  --text-headline-md--letter-spacing: -0.015em;
+  --text-headline-md--font-weight: 500;
+
+  --text-headline-sm: 1.1875rem;
+  --text-headline-sm--line-height: 1.45;
+  --text-headline-sm--letter-spacing: -0.01em;
+  --text-headline-sm--font-weight: 600;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.65;
+  --text-body-lg--letter-spacing: -0.005em;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.55;
+  --text-body-md--letter-spacing: 0em;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.4;
+  --text-body-sm--letter-spacing: 0em;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-code: 0.75rem;
+  --text-label-code--line-height: 1.125rem;
+  --text-label-code--letter-spacing: 0.02em;
+  --text-label-code--font-weight: 500;
+
+  --text-label-caps: 0.75rem;
+  --text-label-caps--line-height: 1rem;
+  --text-label-caps--letter-spacing: 0.06em;
+  --text-label-caps--font-weight: 500;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Architectural 1px grid background matching reference screens */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 29, 32, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 29, 32, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes orbitSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-orbit-slow {
+  animation: orbitSlow 48s linear infinite;
+}
+
+.card-editorial {
+  border: 1px solid var(--color-surface-container-highest);
+  box-shadow: none;
+}
+
+.card-interactive {
+  border: 1px solid var(--color-surface-container-highest);
+  transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 280ms ease;
+}
+
+.card-interactive:hover {
+  border-color: var(--color-on-surface);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-interactive:hover {
+    transform: translateY(-2px);
+  }
+}
