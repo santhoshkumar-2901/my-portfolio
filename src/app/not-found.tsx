@@ -71,14 +71,15 @@ export default function NotFound() {
           </div>
         </div>
 
-        {/* Right: Orbital ring + bounded lunar surface crop (102x150 native) */}
+        {/* Right: Orbital ring + high-resolution lunar surface artwork (848x1264 native) */}
         <div className="relative flex items-center justify-center lg:col-span-3 lg:justify-end">
           <div className="relative flex w-full max-w-[210px] items-center justify-end overflow-hidden border border-surface-container-highest bg-surface-container-low p-space-sm">
             <Image
-              src="/images/not-found-moon.png"
+              src="/images/not-found-moon-hq.jpg"
               alt="Monochrome lunar surface with orbital ring"
-              width={102}
-              height={150}
+              width={848}
+              height={1264}
+              sizes="210px"
               className="h-auto w-full object-contain"
             />
           </div>

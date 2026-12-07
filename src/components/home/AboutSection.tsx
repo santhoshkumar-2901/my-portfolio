@@ -35,12 +35,13 @@ export function AboutSection() {
 
           <Reveal delayMs={80} className="lg:col-span-6">
             <div className="mx-auto w-full max-w-[440px] lg:mr-0">
-              {/* Approved monochrome collage crop (241x164 native, flush without card border) */}
+              {/* High-resolution monochrome collage (1264x848 native, flush without card border) */}
               <Image
-                src="/images/about-collage.png"
+                src="/images/about-collage-hq.jpg"
                 alt="Monochrome architectural collage composition"
-                width={241}
-                height={164}
+                width={1264}
+                height={848}
+                sizes="(max-width: 1024px) 100vw, 440px"
                 className="h-auto w-full object-cover"
               />
             </div>

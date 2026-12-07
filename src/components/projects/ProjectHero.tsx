@@ -11,13 +11,14 @@ interface ProjectHeroProps {
 function CaseStudyVisual({ slug }: { slug: string }) {
   if (slug === "axdoro") {
     return (
-      <div className="bg-arch-grid relative w-full max-w-[460px] overflow-hidden">
+      <div className="bg-arch-grid relative w-full max-w-[520px] overflow-hidden">
         <Image
-          src="/images/case-axdoro.png"
+          src="/images/case-axdoro-hq.jpg"
           alt="Monochrome editorial fashion portrait representing Axdoro visual direction"
-          width={296}
-          height={248}
+          width={1200}
+          height={896}
           priority
+          sizes="(max-width: 1024px) 100vw, 520px"
           className="h-auto w-full object-contain"
         />
       </div>
