@@ -30,7 +30,6 @@ export const siteConfig = {
     { label: "Contact", href: "/#contact" },
   ] satisfies NavItem[],
   headerNavItems: [
-    { label: "Work", href: "/#projects" },
     { label: "About", href: "/#about" },
     { label: "Services", href: "/#services" },
     { label: "Process", href: "/#process" },

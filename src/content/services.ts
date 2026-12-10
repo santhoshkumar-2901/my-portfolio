@@ -1,3 +1,5 @@
+import { siteConfig } from "@/content/site";
+
 export interface ServiceCategory {
   id: string;
   code: string;
@@ -82,6 +84,6 @@ export const servicesContent: ServicesContent = {
     heading: "Have a project in mind?",
     description: "Let's talk about what you want to build.",
     label: "Let's Talk",
-    href: "/#contact",
+    href: `mailto:${siteConfig.email}`,
   },
 };

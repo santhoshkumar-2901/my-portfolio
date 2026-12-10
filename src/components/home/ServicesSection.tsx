@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -56,16 +55,16 @@ export function ServicesSection() {
               </p>
             </div>
 
-            <Link
+            <a
               href={servicesContent.cta.href}
-              className="group inline-flex min-h-[44px] shrink-0 items-center gap-2 bg-primary px-5 py-2.5 font-body-sm text-body-sm font-medium text-on-primary transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container-low"
+              className="group inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-body-sm text-body-sm font-medium text-on-primary transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container-low"
             >
               <span>{servicesContent.cta.label}</span>
               <ArrowRight
                 aria-hidden="true"
                 className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1 motion-reduce:group-hover:translate-x-0"
               />
-            </Link>
+            </a>
           </div>
         </Reveal>
       </div>

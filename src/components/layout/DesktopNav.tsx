@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import type { NavItem } from "@/content/site";
+import { siteConfig, type NavItem } from "@/content/site";
 
 interface DesktopNavProps {
   items: readonly NavItem[];
@@ -63,10 +63,27 @@ export function DesktopNav({ items }: DesktopNavProps) {
       className="hidden items-center gap-space-md md:flex lg:gap-space-lg"
     >
       {items.map((item) => {
+        const isContactCta = item.href === "/#contact";
         const isProjectRoute =
           pathname.startsWith("/projects") && item.href === "/#projects";
         const isActive =
           isProjectRoute || (pathname === "/" && activeHash === item.href);
+
+        if (isContactCta) {
+          return (
+            <a
+              key={item.href}
+              href={`mailto:${siteConfig.email}`}
+              className="inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-full bg-primary px-4 py-2 font-body-sm text-body-sm font-medium text-on-primary transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+            >
+              <span
+                aria-hidden="true"
+                className="h-2 w-2 rounded-full bg-primary-container"
+              />
+              <span>Let&apos;s Talk</span>
+            </a>
+          );
+        }
 
         return (
           <Link

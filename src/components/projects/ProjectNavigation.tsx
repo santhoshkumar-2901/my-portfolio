@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Reveal } from "@/components/ui/Reveal";
+import { siteConfig } from "@/content/site";
 import type { ProjectItem } from "@/content/projects";
 
 interface ProjectNavigationProps {
@@ -47,7 +48,7 @@ export function ProjectNavigation({
               )}
             </div>
 
-            <ButtonLink href="/#contact" variant="primary" className="shrink-0">
+            <ButtonLink href={`mailto:${siteConfig.email}`} variant="primary" className="shrink-0">
               <span>{ctaLabel}</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </ButtonLink>
@@ -57,11 +58,11 @@ export function ProjectNavigation({
         <Reveal delayMs={80}>
           <nav
             aria-label="Project Navigation"
-            className="grid grid-cols-1 items-stretch gap-space-md md:grid-cols-3"
+            className="grid grid-cols-1 items-stretch gap-space-md sm:grid-cols-2 md:grid-cols-3"
           >
             <Link
               href={`/projects/${previous.slug}`}
-              className="card-interactive flex min-h-[44px] flex-col justify-between gap-space-sm rounded-lg bg-surface-container-lowest p-space-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+              className="card-interactive order-2 flex min-h-[44px] flex-col justify-between gap-space-sm rounded-lg bg-surface-container-lowest p-space-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface sm:order-1 md:order-1"
             >
               <div className="flex items-center justify-between gap-space-xs">
                 <span className="inline-flex items-center gap-1.5 font-label-caps text-label-caps uppercase text-tertiary">
@@ -86,7 +87,7 @@ export function ProjectNavigation({
               </div>
             </Link>
 
-            <div className="flex flex-col items-center justify-center gap-space-xs">
+            <div className="order-3 flex flex-col items-center justify-center gap-space-xs sm:col-span-2 md:order-2 md:col-span-1">
               <ButtonLink
                 href="/#projects"
                 variant="secondary"
@@ -104,7 +105,7 @@ export function ProjectNavigation({
 
             <Link
               href={`/projects/${next.slug}`}
-              className="card-interactive flex min-h-[44px] flex-col justify-between gap-space-sm rounded-lg bg-surface-container-lowest p-space-md text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface md:text-right"
+              className="card-interactive order-1 flex min-h-[44px] flex-col justify-between gap-space-sm rounded-lg bg-surface-container-lowest p-space-md text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface sm:order-2 md:order-3 md:text-right"
             >
               <div className="flex items-center justify-between gap-space-xs md:flex-row-reverse">
                 <span className="inline-flex items-center gap-1.5 font-label-caps text-label-caps uppercase text-primary md:justify-end">

@@ -11,7 +11,7 @@ interface ProjectHeroProps {
 function CaseStudyVisual({ slug }: { slug: string }) {
   if (slug === "axdoro") {
     return (
-      <div className="bg-arch-grid relative w-full max-w-[520px] overflow-hidden">
+      <div className="bg-arch-grid relative w-full max-w-[520px] overflow-hidden rounded-2xl">
         <Image
           src="/images/case-axdoro-hq.jpg"
           alt="Monochrome editorial fashion portrait representing Axdoro visual direction"
@@ -27,7 +27,7 @@ function CaseStudyVisual({ slug }: { slug: string }) {
 
   if (slug === "topgud") {
     return (
-      <div className="relative w-full max-w-[520px] overflow-hidden bg-surface-container-low">
+      <div className="relative w-full max-w-[520px] overflow-hidden rounded-2xl bg-surface-container-low">
         <Image
           src="/images/work-topgud-hq.png"
           alt="Monochrome 3D radial node sculpture representing TopGud marketplace"
@@ -42,7 +42,7 @@ function CaseStudyVisual({ slug }: { slug: string }) {
   }
 
   return (
-    <div className="relative aspect-[16/10] w-full max-w-[520px] overflow-hidden bg-inverse-surface">
+    <div className="relative aspect-[16/10] w-full max-w-[520px] overflow-hidden rounded-2xl bg-inverse-surface">
       <BookDriverAnnaArtwork gradientId="bda-lime-glow-hero" />
     </div>
   );

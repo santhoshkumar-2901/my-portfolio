@@ -23,10 +23,6 @@ export function Header() {
 
         <div className="flex items-center gap-space-lg">
           <DesktopNav items={siteConfig.headerNavItems} />
-          <span
-            aria-hidden="true"
-            className="hidden h-4 w-4 rounded-full bg-primary-container md:inline-block"
-          />
           <MobileDrawer />
         </div>
       </div>

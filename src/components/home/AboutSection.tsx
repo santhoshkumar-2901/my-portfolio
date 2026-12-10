@@ -34,7 +34,7 @@ export function AboutSection() {
           </Reveal>
 
           <Reveal delayMs={80} className="lg:col-span-6">
-            <div className="mx-auto w-full max-w-[440px] lg:mr-0">
+            <div className="mx-auto w-full max-w-[440px] overflow-hidden rounded-2xl lg:mr-0">
               {/* High-resolution monochrome collage (1264x848 native, flush without card border) */}
               <Image
                 src="/images/about-collage-hq.jpg"

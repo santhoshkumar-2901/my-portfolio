@@ -104,35 +104,8 @@ export const projectsSectionMeta = {
 
 export const projects: ProjectItem[] = [
   {
-    slug: "axdoro",
-    indexLabel: "PROJECT 01",
-    statusLabel: "LIVE & OPERATIONAL",
-    name: "Axdoro",
-    category: "Clothing & Online Store",
-    summary:
-      "A complete online clothing store where customers can explore products, choose their preferred styles and place orders with ease.",
-    highlights: [
-      "Client project currently live and operational",
-      "Atomic checkout with deterministic PostgreSQL row locking, idempotency keys, and dynamic UPI QR configuration",
-      "9-tab Admin Portal with staged Cloudinary media uploads, optimistic concurrency control, and append-only audit logs",
-    ],
-    stackTags: [
-      "React 18",
-      "TypeScript",
-      "Express",
-      "Neon (PostgreSQL)",
-      "Tailwind CSS",
-      "Cloudinary",
-      "Vercel",
-    ],
-    ctaLabel: "View Case Study",
-    ctaHref: "/projects/axdoro",
-    screenshotLabel: "Axdoro — Storefront Preview",
-    caseStudy: axdoroCaseStudy,
-  },
-  {
     slug: "topgud",
-    indexLabel: "PROJECT 02",
+    indexLabel: "PROJECT 01",
     statusLabel: "LIVE & OPERATIONAL",
     name: "TopGud",
     category: "Multi-Vendor Online Marketplace",
@@ -159,6 +132,33 @@ export const projects: ProjectItem[] = [
     ctaHref: "/projects/topgud",
     screenshotLabel: "TopGud — Marketplace Preview",
     caseStudy: topgudCaseStudy,
+  },
+  {
+    slug: "axdoro",
+    indexLabel: "PROJECT 02",
+    statusLabel: "LIVE & OPERATIONAL",
+    name: "Axdoro",
+    category: "Clothing & Online Store",
+    summary:
+      "A complete online clothing store where customers can explore products, choose their preferred styles and place orders with ease.",
+    highlights: [
+      "Client project currently live and operational",
+      "Atomic checkout with deterministic PostgreSQL row locking, idempotency keys, and dynamic UPI QR configuration",
+      "9-tab Admin Portal with staged Cloudinary media uploads, optimistic concurrency control, and append-only audit logs",
+    ],
+    stackTags: [
+      "React 18",
+      "TypeScript",
+      "Express",
+      "Neon (PostgreSQL)",
+      "Tailwind CSS",
+      "Cloudinary",
+      "Vercel",
+    ],
+    ctaLabel: "View Case Study",
+    ctaHref: "/projects/axdoro",
+    screenshotLabel: "Axdoro — Storefront Preview",
+    caseStudy: axdoroCaseStudy,
   },
   {
     slug: "book-driver-anna",

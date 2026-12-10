@@ -34,7 +34,7 @@ export function ProjectsSection() {
               </p>
               <div className="pt-space-xs">
                 <Link
-                  href="/projects/axdoro"
+                  href="/projects/topgud"
                   className="group inline-flex min-h-[44px] items-center gap-2 font-body-sm text-body-sm font-medium text-on-surface transition-colors hover:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
                 >
                   <span>View All Projects</span>
@@ -47,72 +47,89 @@ export function ProjectsSection() {
             </div>
           </Reveal>
 
-          {axdoro && (
+          {topgud && (
             <Reveal delayMs={80} className="lg:col-span-8">
               <Link
-                href={axdoro.ctaHref}
-                className="group relative flex min-h-[280px] w-full flex-col justify-end overflow-hidden bg-inverse-surface text-inverse-on-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[340px]"
+                href={topgud.ctaHref}
+                className="group relative flex min-h-[280px] w-full flex-col justify-end overflow-hidden rounded-2xl bg-surface-container-low text-inverse-on-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[340px]"
               >
                 <Image
-                  src="/images/work-axdoro-hq.png"
-                  alt="Monochrome architectural arches representing Axdoro editorial direction"
+                  src="/images/work-topgud-hq.png"
+                  alt="Monochrome 3D radial node sculpture representing TopGud marketplace"
                   fill
                   sizes="(max-width: 1024px) 100vw, 840px"
                   className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:group-hover:scale-100"
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-r from-[#101D20]/90 via-[#101D20]/30 to-transparent"
+                  className="absolute inset-0 bg-gradient-to-r from-[#101D20]/85 via-[#101D20]/30 to-transparent"
                 />
 
                 <div className="relative z-10 flex max-w-sm flex-col gap-space-md p-space-lg md:p-space-xl">
+                  <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-inverse-on-surface/15 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-inverse-on-surface backdrop-blur-sm">
+                    <span className="h-1.5 w-1.5 rounded-full bg-primary-container" aria-hidden="true" />
+                    <span>Live</span>
+                  </span>
+
                   <div>
                     <h3 className="font-sans text-headline-md font-medium text-inverse-on-surface md:text-headline-lg">
-                      {axdoro.name}
+                      {topgud.name}
                     </h3>
                     <p className="mt-1 font-body-sm text-body-sm text-inverse-on-surface/85">
-                      {axdoro.category}
+                      {topgud.category}
                     </p>
                   </div>
 
-                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-inverse-on-surface/60 text-inverse-on-surface transition-colors group-hover:border-primary-container group-hover:bg-primary-container group-hover:text-on-primary-container">
-                    <ArrowRight
-                      aria-hidden="true"
-                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
-                    />
-                  </span>
+                  <div className="flex items-center gap-3">
+                    <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-inverse-on-surface/60 text-inverse-on-surface transition-colors group-hover:border-primary-container group-hover:bg-primary-container group-hover:text-on-primary-container">
+                      <ArrowRight
+                        aria-hidden="true"
+                        className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
+                      />
+                    </span>
+                    <span className="font-mono text-xs uppercase tracking-[0.14em] text-inverse-on-surface/80 transition-colors group-hover:text-inverse-on-surface">
+                      View Case Study
+                    </span>
+                  </div>
                 </div>
               </Link>
             </Reveal>
           )}
         </div>
 
-        {/* Bottom Row: TopGud (Left) + Book Driver Anna (Right) */}
+        {/* Bottom Row: Axdoro (Left) + Book Driver Anna (Right) */}
         <div className="grid grid-cols-1 gap-space-lg lg:grid-cols-12">
-          {topgud && (
+          {axdoro && (
             <Reveal delayMs={120} className="lg:col-span-5">
               <Link
-                href={topgud.ctaHref}
-                className="group relative flex min-h-[240px] w-full flex-col justify-end overflow-hidden bg-surface-container-low transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[260px]"
+                href={axdoro.ctaHref}
+                className="group relative flex min-h-[240px] w-full flex-col justify-between overflow-hidden rounded-2xl bg-inverse-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[260px]"
               >
                 <Image
-                  src="/images/work-topgud-hq.png"
-                  alt="Monochrome 3D radial node sculpture representing TopGud marketplace"
+                  src="/images/work-axdoro-hq.png"
+                  alt="Monochrome architectural arches representing Axdoro editorial direction"
                   fill
                   sizes="(max-width: 1024px) 100vw, 520px"
                   className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:group-hover:scale-100"
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-tr from-[#101D20]/80 via-transparent to-transparent"
+                  className="absolute inset-0 bg-gradient-to-tr from-[#101D20]/85 via-[#101D20]/25 to-transparent"
                 />
+
+                <div className="relative z-10 p-space-lg pb-0">
+                  <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-inverse-on-surface/15 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-inverse-on-surface backdrop-blur-sm">
+                    <span className="h-1.5 w-1.5 rounded-full bg-primary-container" aria-hidden="true" />
+                    <span>Live</span>
+                  </span>
+                </div>
 
                 <div className="relative z-10 flex flex-col gap-space-xs p-space-lg">
                   <h3 className="font-sans text-headline-md font-medium text-inverse-on-surface">
-                    {topgud.name}
+                    {axdoro.name}
                   </h3>
                   <div className="flex items-center gap-1.5 font-body-sm text-body-sm text-inverse-on-surface/90">
-                    <span>{topgud.category}</span>
+                    <span>{axdoro.category}</span>
                     <ChevronRight
                       aria-hidden="true"
                       className="h-4 w-4 text-primary-container transition-transform duration-200 group-hover:translate-x-1 motion-reduce:group-hover:translate-x-0"
@@ -127,10 +144,16 @@ export function ProjectsSection() {
             <Reveal delayMs={160} className="lg:col-span-7">
               <Link
                 href={bda.ctaHref}
-                className="group relative flex min-h-[240px] w-full flex-col justify-end overflow-hidden bg-inverse-surface p-space-lg text-inverse-on-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[260px]"
+                className="group relative flex min-h-[240px] w-full flex-col justify-between overflow-hidden rounded-2xl bg-inverse-surface p-space-lg text-inverse-on-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[260px]"
               >
                 {/* Rich decorative dark street-grid + glowing Acid Lime route SVG (not a real map) */}
                 <BookDriverAnnaArtwork gradientId="bda-lime-glow-home" />
+
+                <div className="relative z-10">
+                  <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-inverse-on-surface/15 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-inverse-on-surface/90 backdrop-blur-sm">
+                    <span>In Progress</span>
+                  </span>
+                </div>
 
                 <div className="relative z-10 flex max-w-md flex-col gap-space-xs">
                   <h3 className="font-sans text-headline-md font-medium text-inverse-on-surface md:text-headline-lg">

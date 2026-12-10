@@ -13,7 +13,7 @@ const variantStyles: Record<Variant, string> = {
 };
 
 const baseStyles =
-  "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm px-space-md py-space-sm font-label-caps text-label-caps tracking-wide transition-[background-color,border-color,color,transform] duration-200 active:scale-[0.98] motion-reduce:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-surface";
+  "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-space-lg py-space-sm font-label-caps text-label-caps tracking-wide transition-[background-color,border-color,color,transform] duration-200 active:scale-[0.98] motion-reduce:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-surface";
 
 export function getButtonClassName(variant: Variant = "primary", className = "") {
   return `${baseStyles} ${variantStyles[variant]} ${className}`.trim();

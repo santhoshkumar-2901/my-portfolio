@@ -1,4 +1,5 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { CopyEmailButton } from "@/components/home/CopyEmailButton";
 import { Reveal } from "@/components/ui/Reveal";
 import { contactContent } from "@/content/contact";
 import { siteConfig } from "@/content/site";
@@ -58,12 +59,15 @@ export function ContactSection() {
                 <p className="font-mono text-xs uppercase tracking-[0.16em] text-on-surface/65">
                   {contactContent.directChannelHeading}
                 </p>
-                <a
-                  href={`mailto:${siteConfig.email}`}
-                  className="inline-flex min-h-[44px] items-center break-all font-label-code text-label-code text-on-surface underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
-                >
-                  {siteConfig.email}
-                </a>
+                <div className="flex flex-wrap items-center gap-x-space-sm gap-y-1">
+                  <a
+                    href={`mailto:${siteConfig.email}`}
+                    className="inline-flex min-h-[44px] items-center break-all font-label-code text-label-code text-on-surface underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+                  >
+                    {siteConfig.email}
+                  </a>
+                  <CopyEmailButton email={siteConfig.email} />
+                </div>
               </div>
             )}
             <div className="flex flex-col gap-1">

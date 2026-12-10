@@ -1,5 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { heroContent } from "@/content/home";
+import { siteConfig } from "@/content/site";
 
 export function HeroSection() {
   return (
@@ -27,6 +30,30 @@ export function HeroSection() {
           <p className="mt-6 max-w-md font-sans text-[15px] leading-[1.55] text-on-surface/90 md:text-[17px]">
             {heroContent.intro}
           </p>
+
+          <div className="mt-7 flex flex-wrap items-center gap-x-space-lg gap-y-space-sm">
+            <Link
+              href="/#projects"
+              className="group inline-flex min-h-[44px] items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-body-sm text-body-sm font-medium text-on-primary transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+            >
+              <span>View My Work</span>
+              <ArrowDown
+                aria-hidden="true"
+                className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5 motion-reduce:group-hover:translate-y-0"
+              />
+            </Link>
+
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="group inline-flex min-h-[44px] items-center gap-1.5 font-body-sm text-body-sm font-medium text-on-surface underline decoration-on-surface/40 underline-offset-4 transition-colors hover:decoration-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+            >
+              <span>Let&apos;s Talk</span>
+              <ArrowRight
+                aria-hidden="true"
+                className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
+              />
+            </a>
+          </div>
         </div>
 
         {/* Right-Side Seamless Editorial Collage Composition anchored to max-w-7xl */}
