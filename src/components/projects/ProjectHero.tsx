@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
-import { BookDriverAnnaArtwork } from "@/components/projects/BookDriverAnnaArtwork";
+import { ArrowDown, ArrowLeft, ArrowUpRight } from "lucide-react";
 import type { ProjectItem } from "@/content/projects";
 
 interface ProjectHeroProps {
@@ -29,28 +28,35 @@ function CaseStudyVisual({ slug }: { slug: string }) {
     return (
       <div className="relative w-full max-w-[520px] overflow-hidden rounded-2xl bg-surface-container-low">
         <Image
-          src="/images/work-topgud-hq.png"
-          alt="Monochrome 3D radial node sculpture representing TopGud marketplace"
-          width={1376}
-          height={768}
+          src="/images/work-topgud-hq.jpg"
+          alt="Architectural multi-vendor marketplace atrium representing TopGud"
+          width={1024}
+          height={576}
           priority
           sizes="(max-width: 1024px) 100vw, 520px"
-          className="h-auto w-full object-cover"
+          className="h-auto w-full origin-top-left scale-[1.08] object-cover"
         />
       </div>
     );
   }
 
   return (
-    <div className="relative aspect-[16/10] w-full max-w-[520px] overflow-hidden rounded-2xl bg-inverse-surface">
-      <BookDriverAnnaArtwork gradientId="bda-lime-glow-hero" />
+    <div className="relative w-full max-w-[520px] overflow-hidden rounded-2xl bg-inverse-surface">
+      <Image
+        src="/images/work-bda-hq.jpg"
+        alt="Architectural fleet hub representing Book Driver Anna car and van booking service"
+        width={1024}
+        height={576}
+        priority
+        sizes="(max-width: 1024px) 100vw, 520px"
+        className="h-auto w-full origin-top-left scale-[1.08] object-cover"
+      />
     </div>
   );
 }
 
 export function ProjectHero({ project }: ProjectHeroProps) {
-  const { liveUrl, repoUrl, heroPrimaryCtaLabel, heroLiveCtaLabel } =
-    project.caseStudy;
+  const { liveUrl, repoUrl, heroLiveCtaLabel } = project.caseStudy;
 
   return (
     <section
@@ -68,12 +74,22 @@ export function ProjectHero({ project }: ProjectHeroProps) {
             className="inline-flex min-h-[44px] items-center gap-2 font-label-code text-label-code uppercase tracking-wider text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
           >
             <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span>Selected Works</span>
+            <span>Back to Work</span>
           </Link>
 
-          <span className="font-label-code text-label-code uppercase text-tertiary">
-            {project.statusLabel}
-          </span>
+          {project.statusLabel === "LIVE" ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-on-primary">
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full bg-primary-container"
+              />
+              <span>Live</span>
+            </span>
+          ) : (
+            <span className="inline-flex items-center rounded-full bg-surface-container-low px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-on-surface-variant">
+              <span>In Progress</span>
+            </span>
+          )}
         </nav>
 
         {/* Editorial Split Hero matching 03-axdoro-case-study.png */}
@@ -95,29 +111,29 @@ export function ProjectHero({ project }: ProjectHeroProps) {
             </p>
 
             <div className="flex flex-wrap items-center gap-x-space-lg gap-y-space-sm border-t border-on-surface/25 pt-space-md">
-              <a
-                href="#overview-title"
-                className="group inline-flex min-h-[44px] items-center gap-2 font-body-sm text-body-sm font-medium text-on-surface transition-colors hover:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
-              >
-                <span>{heroPrimaryCtaLabel ?? "Explore the Journey"}</span>
-                <ArrowRight
-                  className="h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1 motion-reduce:group-hover:translate-x-0"
-                  aria-hidden="true"
-                />
-              </a>
-
               {liveUrl && (
                 <a
                   href={liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Visit live ${project.name} website (opens in a new tab)`}
-                  className="inline-flex min-h-[44px] items-center gap-1.5 font-label-code text-label-code uppercase tracking-wider text-on-surface underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+                  className="group inline-flex min-h-[44px] items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-body-sm text-body-sm font-medium text-on-primary transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
                 >
-                  <span>{heroLiveCtaLabel ?? "Visit Live Site"}</span>
+                  <span>{heroLiveCtaLabel ?? "Visit Live Website"}</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </a>
               )}
+
+              <a
+                href="#overview-title"
+                className="group inline-flex min-h-[44px] items-center gap-1.5 font-body-sm text-body-sm font-medium text-on-surface underline decoration-on-surface/40 underline-offset-4 transition-colors hover:decoration-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+              >
+                <span>How It Works</span>
+                <ArrowDown
+                  className="h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-y-0.5 motion-reduce:group-hover:translate-y-0"
+                  aria-hidden="true"
+                />
+              </a>
 
               {repoUrl && (
                 <a

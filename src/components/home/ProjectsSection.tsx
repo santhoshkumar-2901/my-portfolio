@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
-import { BookDriverAnnaArtwork } from "@/components/projects/BookDriverAnnaArtwork";
 import { projects, projectsSectionMeta } from "@/content/projects";
 
 export function ProjectsSection() {
@@ -37,7 +36,7 @@ export function ProjectsSection() {
                   href="/projects/topgud"
                   className="group inline-flex min-h-[44px] items-center gap-2 font-body-sm text-body-sm font-medium text-on-surface transition-colors hover:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
                 >
-                  <span>View All Projects</span>
+                  <span>View Featured Project</span>
                   <ArrowRight
                     aria-hidden="true"
                     className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1 motion-reduce:group-hover:translate-x-0"
@@ -54,11 +53,11 @@ export function ProjectsSection() {
                 className="group relative flex min-h-[280px] w-full flex-col justify-end overflow-hidden rounded-2xl bg-surface-container-low text-inverse-on-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[340px]"
               >
                 <Image
-                  src="/images/work-topgud-hq.png"
-                  alt="Monochrome 3D radial node sculpture representing TopGud marketplace"
+                  src="/images/work-topgud-hq.jpg"
+                  alt="Architectural multi-vendor marketplace atrium representing TopGud"
                   fill
                   sizes="(max-width: 1024px) 100vw, 840px"
-                  className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:group-hover:scale-100"
+                  className="origin-top-left scale-[1.08] object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.10] motion-reduce:group-hover:scale-[1.08]"
                 />
                 <div
                   aria-hidden="true"
@@ -146,8 +145,17 @@ export function ProjectsSection() {
                 href={bda.ctaHref}
                 className="group relative flex min-h-[240px] w-full flex-col justify-between overflow-hidden rounded-2xl bg-inverse-surface p-space-lg text-inverse-on-surface transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:hover:translate-y-0 md:min-h-[260px]"
               >
-                {/* Rich decorative dark street-grid + glowing Acid Lime route SVG (not a real map) */}
-                <BookDriverAnnaArtwork gradientId="bda-lime-glow-home" />
+                <Image
+                  src="/images/work-bda-hq.jpg"
+                  alt="Architectural fleet hub representing Book Driver Anna car and van booking service"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 700px"
+                  className="origin-top-left scale-[1.08] object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.10] motion-reduce:group-hover:scale-[1.08]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-tr from-[#101D20]/90 via-[#101D20]/35 to-transparent"
+                />
 
                 <div className="relative z-10">
                   <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-inverse-on-surface/15 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-inverse-on-surface/90 backdrop-blur-sm">

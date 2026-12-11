@@ -27,7 +27,7 @@ export const bookDriverAnnaCaseStudy: ProjectCaseStudy = {
     },
   ],
   clientStory: {
-    aboutHeading: "The Project",
+    aboutHeading: "About the Project",
     aboutBody: [
       "Book Driver Anna is a web project for a transport business in Bengaluru, focused on presenting its car and van services online and making it easier for potential customers to discover the business.",
     ],

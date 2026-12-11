@@ -27,13 +27,13 @@ export const axdoroCaseStudy: ProjectCaseStudy = {
     },
   ],
   clientStory: {
-    aboutHeading: "The Project",
+    aboutHeading: "About the Project",
     aboutBody: [
       "Axdoro is an online clothing store built to make shopping simple for customers and everyday store management easier for the business.",
       "Customers can browse clothing, select product options, place orders and request returns. The business can manage products, orders, enquiries and store content from one central dashboard.",
     ],
     detailsHeading: "Project Details",
-    challengeHeading: "The Challenge",
+    challengeHeading: "What the Business Needed",
     challengeBody:
       "The business needed more than a basic online store. It needed a smooth shopping experience for customers and a practical way to manage products, stock, orders, custom requests and returns.",
     builtHeading: "What I Built",
@@ -62,7 +62,7 @@ export const axdoroCaseStudy: ProjectCaseStudy = {
     builtWithHeading: "Built With",
     builtWith:
       "React · TypeScript · Tailwind CSS · Express · PostgreSQL · Cloudinary · Vercel",
-    resultHeading: "The Result",
+    resultHeading: "The Outcome",
     resultBody:
       "Axdoro is now a live online clothing store with a customer-facing shopping experience and a dedicated admin dashboard for managing everyday store operations.",
     ctaHeading: "Have a Similar Idea?",

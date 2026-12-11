@@ -106,7 +106,7 @@ export const projects: ProjectItem[] = [
   {
     slug: "topgud",
     indexLabel: "PROJECT 01",
-    statusLabel: "LIVE & OPERATIONAL",
+    statusLabel: "LIVE",
     name: "TopGud",
     category: "Multi-Vendor Online Marketplace",
     summary:
@@ -136,7 +136,7 @@ export const projects: ProjectItem[] = [
   {
     slug: "axdoro",
     indexLabel: "PROJECT 02",
-    statusLabel: "LIVE & OPERATIONAL",
+    statusLabel: "LIVE",
     name: "Axdoro",
     category: "Clothing & Online Store",
     summary:

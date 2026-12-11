@@ -81,7 +81,7 @@ export default function RootLayout({
         <main
           id="main-content"
           tabIndex={-1}
-          className="min-h-[calc(100vh-20rem)] w-full bg-surface pt-20 focus:outline-none"
+          className="min-h-[calc(100vh-20rem)] w-full bg-surface focus:outline-none"
         >
           {children}
         </main>

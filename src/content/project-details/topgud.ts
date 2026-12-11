@@ -27,13 +27,13 @@ export const topgudCaseStudy: ProjectCaseStudy = {
     },
   ],
   clientStory: {
-    aboutHeading: "The Project",
+    aboutHeading: "About the Project",
     aboutBody: [
       "TopGud is a multi-vendor marketplace designed to bring the shopping experience, seller activities and business management together in one platform.",
       "Customers can explore products, while sellers manage their stores and administrators oversee the marketplace.",
     ],
     detailsHeading: "Project Details",
-    challengeHeading: "The Challenge",
+    challengeHeading: "What the Business Needed",
     challengeBody:
       "Building a marketplace involves more than creating an online shopping website. The platform needed to support different types of users, bring their activities together and provide a clear way to manage the overall marketplace.",
     builtHeading: "What I Built",
@@ -54,15 +54,15 @@ export const topgudCaseStudy: ProjectCaseStudy = {
           "An administration area that brings marketplace operations and oversight together in one place.",
       },
       {
-        title: "A Connected Platform",
+        title: "One Unified System",
         description:
-          "A shared platform that brings customer shopping, seller activities and administrative operations together.",
+          "Customers, sellers, and admins stay synced in one place without manual coordination.",
       },
     ],
     builtWithHeading: "Built With",
     builtWith:
       "React · Vite · JavaScript · Tailwind CSS · Express · TiDB · Cloudinary · Resend · Vercel · Render",
-    resultHeading: "The Result",
+    resultHeading: "The Outcome",
     resultBody:
       "TopGud is a live multi-vendor marketplace that brings customer shopping, vendor operations and administrative management together in one platform.",
     ctaHeading: "Have a Similar Idea?",

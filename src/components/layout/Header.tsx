@@ -5,7 +5,7 @@ import { MobileDrawer } from "@/components/layout/MobileDrawer";
 
 export function Header() {
   return (
-    <header className="fixed top-0 left-0 z-40 w-full bg-surface/95 px-margin backdrop-blur-sm lg:px-margin-desktop">
+    <header className="relative z-40 w-full bg-surface px-margin lg:px-margin-desktop">
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-space-sm">
         <Link
           href="/"
